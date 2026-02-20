@@ -42,3 +42,14 @@ data/*
 !data/iq_examples/
 data/iq_examples/*.iq
 data/iq_examples/*.sigmf-data
+.internal/
+obj/
+tests/obj/
+tests/bin/
+.pocl_kcache/
+*.o
+*.ali
+*.stdout
+*.stderr
+*.bexch
+docs/VV/Execution_Logs/local/
